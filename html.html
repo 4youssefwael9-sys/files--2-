@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Dental Clinic</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        height: 100vh;
+        background: url("dental.jpg") center/cover no-repeat;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .login-box {
+        background: rgba(0, 0, 0, 0.6);
+        padding: 40px;
+        border-radius: 10px;
+        color: white;
+        width: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="login-box text-center">
+      <h3>Login</h3>
+
+      <form id="loginForm">
+        <input
+          type="email"
+          id="emailInput"
+          class="form-control mb-3"
+          placeholder="Email"
+          required
+        />
+        <input
+          type="password"
+          id="passwordInput"
+          class="form-control mb-3"
+          placeholder="Password"
+          required
+        />
+
+        <button type="submit" class="btn btn-primary w-100">Submit</button>
+      </form>
+    </div>
+
+    <script>
+      document
+        .getElementById("loginForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          window.location.href = "index.html";
+        });
+    </script>
+  </body>
+</html>

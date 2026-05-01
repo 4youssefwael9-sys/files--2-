@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+    background: url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95') center/cover no-repeat;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* Overlay */
+.overlay {
+    background-color: rgba(0,0,0,0.5);
+    padding: 50px;
+    border-radius: 10px;
+}
+
+/* FIX: Scoped gradient to specific sections instead of all <section> tags
+   so the service cards keep their white background */
+.services-section,
+.about-section {
+    background: linear-gradient(to right, #b4b7b8, #ffffff);
+    padding: 60px 0;
+}
+
+.service-box {
+    background: #f8f9fa;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.service-box:hover {
+    background: #0d6efd;
+    color: white;
+    transform: translateY(-10px);
+}
+
+.service-box h3 {
+    font-size: 40px;
+}
